@@ -1,0 +1,41 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# === Virtualenv ===
+.venv/
+venv/
+env/
+ENV/
+
+# === IDE / редакторы ===
+.vscode/
+.idea/
+*.swp
+*~
+
+# === Логи и временные файлы ===
+*.log
+*.tmp
+*.temp
+
+# === Jupyter Notebook checkpoints ===
+.ipynb_checkpoints/
+
+# === Креды и настройки ===
+.env
+*.secret
+
+# === Данные и артефакты ===
+data/*.json
+outputs/*
+!data/qa_dataset.json   # <-- если хотите оставить исходный датасет под контролем Git
+
+# === Кэш и служебные файлы ===
+.DS_Store
+Thumbs.db
