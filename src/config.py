@@ -1,2 +1,2 @@
-DATA_PATH = "data/1_qa_dataset.json"
-OUTPUT_PATH = "outputs/1_qcr_dataset.json"
+DATA_PATH = "data/qa_dataset_sample.json"
+OUTPUT_PATH = "outputs/qcr_dataset.json"
